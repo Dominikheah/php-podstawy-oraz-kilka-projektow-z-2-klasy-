@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wszystko">
+        <select id="plec">
+            <option value="M">męszczyzna</option>
+            <option value="K">kobieta</option>
+        </select>
+
+        <input id="masa" type="text" placeholder="Masa">
+        <input id="wzrost" type="text" placeholder="Wzrost">
+        <input id="wiek" type="text" placeholder="Wiek">
+
+        <select id="aktywnosc">
+            <option value="1">praca siedząca</option>
+            <option value="2">niska aktywność</option>
+            <option value="3">umiarkowana aktywność</option>
+            <option value="4">wysoka aktywność</option>
+        </select>
+        <button onclick="oblicz()" class="przycisk">Oblicz</button>
+        <div class="container">
+            <p>PPM :</p>
+            <h3 id="wynik"></h3>
+            <p>BMI :</p>
+            <h3 id="wynikBMI"></h3>
+            <div id="kolory">
+                <div class="kolo1"></div>
+                <div class="kolo2"></div>
+                <div class="kolo3"></div>
+                <div class="kolo4"></div>
+                <div class="kolo5"></div>
+               
+            </div>
+             <div id="krecha"></div>
+        </div>
+    </div>
+
+    <script src="js.js"></script>
+</body>
+
+</html>

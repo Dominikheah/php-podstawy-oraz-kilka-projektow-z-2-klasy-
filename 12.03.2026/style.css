@@ -1,0 +1,117 @@
+body, html{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ 
+}
+#zegar{
+    background-color: rgb(193, 226, 255);
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px auto;
+}
+#second{
+    background-color: black;
+    height: 230px;
+    width: 5px;
+   
+   position: absolute;
+   transform-origin: top;
+   
+}
+#minutes{
+    background-color: black;
+    height: 9px;
+    width: 200px;
+ position: absolute;
+transform-origin: top;
+}
+.kolko{
+    position: absolute;
+    background-color: black;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

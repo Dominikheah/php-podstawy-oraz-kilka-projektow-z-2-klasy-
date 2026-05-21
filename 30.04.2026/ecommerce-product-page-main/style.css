@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,300&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: hsl(223, 64%, 98%);
+}
+
+header {
+    height: 70px;
+    display: flex;
+    margin: 50px;
+    border-bottom: 1px solid hsl(220, 14%, 75%);
+}
+
+.navbar_left {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    align-items: center;
+
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+
+}
+
+a {
+    text-decoration: none;
+    color: hsl(219, 9%, 45%);
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.navbar_right {
+    display: flex;
+    align-items: center;
+    margin-left: 940px;
+    gap: 30px;
+
+}
+
+.left_images {
+    width: 50%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.img_1 {
+    border-radius: 10px;
+    width: 60%;
+}
+
+.mini_img img {
+    height: 100px;
+    width: 100px;
+    border-radius: 10px;
+}
+
+.mini_img {
+    display: flex;
+    width: 60%;
+    justify-content: space-between;
+}
+
+p {
+    color: hsl(219, 9%, 45%);
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: large;
+}
+
+h1 {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+/*
+zrobic :
+*/
+
+.right_text {
+    width: 30%;
+    height: 40%;
+}
+
+.text {
+    line-height: 25px;
+}
+
+.big_container {
+    display: flex;
+    gap: 10px;
+}
+
+.cena {
+    display: flex;
+    flex-direction: column;
+}
+
+.cen1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.promka {
+    color: whitesmoke;
+    background-color: black;
+    height: 20px;
+    width: 35px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cena p {
+    text-decoration: line-through;
+
+}
+.plus_minus{
+    display: flex;
+    height: 50px;
+    width: 150px;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.container_for_licznik{
+    display: flex;
+    gap: 30px;
+}
+.add_to_cart{
+   display: flex;
+    width: 200px;
+    height: 50px;
+    background-color: hsl(26, 100%, 63%);
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    color: black;
+    align-items: center;
+    justify-content: center;
+  border-radius: 10px;
+}
+.add_to_cart img{
+    width: 15px;
+    height: 15px;
+}
+.in_button{
+    display: flex;
+    gap: 10px;
+}
+.lightbox{
+    
+    position:absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.70);
+    width: 100vw;
+    height: 100vh;
+    justify-content: center;
+   
+}
+#zdjecie1{
+   height: 750px;
+margin-top: 50px;
+}
+.container_left_right{
+    width: 100%;
+    height: 25px;
+    display: flex;
+    
+}
+.container_strzalki{
+    display: flex;
+    width: 100%;
+    position: relative;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+.arrow{
+    width: 45px;
+    height: 60px;
+
+}
+

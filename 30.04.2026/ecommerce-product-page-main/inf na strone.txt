@@ -1,0 +1,17 @@
+zad1
+SELECT nazwa, cena, opis
+FROM Abonamenty;
+zad2
+SELECT ROUND(AVG(cena), 2) AS Srednio_abonament
+FROM Abonamenty;
+zad3
+SELECT a.nazwa, c.cecha
+FROM Abonamenty a
+JOIN SzczegolyAbonamentu sa ON a.id = sa.Abonamenty_id
+JOIN Cechy c ON sa.Cechy_id = c.id
+WHERE a.id = 1;
+zad4
+SELECT nazwa, opis
+FROM Abonamenty
+WHERE opis LIKE '%zdrowie%'
+   OR opis LIKE '%opieką%';

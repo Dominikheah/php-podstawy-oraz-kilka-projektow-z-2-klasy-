@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | E-commerce product page</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 0.6875rem;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="navbar_left">
+      <img src="./images/logo.svg" class="logo" alt="logo">
+      <nav>
+        <a href="#" class="col">Collections</a>
+        <a href="#" class="men">Men</a>
+        <a href="#" class="wom">Women</a>
+        <a href="#" class="abo">About</a>
+        <a href="#" class="con">Contact</a>
+      </nav>
+    </div>
+    <div class="navbar_right">
+      <img src="./images/icon-cart.svg" onclick="pokazkoszyk()" style="height: 25px; width: 25px;" alt="koszyk">
+      <img src="./images/image-avatar.png" style="height: 45px; width: 45;" alt="avatar">
+    </div>
+  </header>
+  <div class="big_container">
+    <div class="left_images">
+      <img src="./images/image-product-1.jpg" class="img_1">
+      <div class="mini_img">
+        <img src="./images/image-product-1-thumbnail.jpg">
+        <img src="./images/image-product-2-thumbnail.jpg">
+        <img src="./images/image-product-3-thumbnail.jpg">
+        <img src="./images/image-product-4-thumbnail.jpg">
+      </div>
+    </div>
+    <div class="right_text">
+      <p>Sneaker Company</p>
+
+      <h1>Fall Limited Edition Sneakers</h1>
+
+      <p class="text">These low-profile sneakers are your perfect casual wear companion. Featuring a
+        durable rubber outer sole, they’ll withstand everything the weather can offer.</p>
+      <div class="cena">
+        <div class="cen1">
+          <h1>$125.00</h1>
+          <div class="promka">50%</div>
+        </div>
+        <p>$250.00</p>
+      </div>
+      <div class="container_for_licznik">
+      <div class="plus_minus">
+        <img src="./images/icon-minus.svg" onclick="minus()">
+        <p><span id="licznik">0</span></p>
+        <img src="./images/icon-plus.svg" onclick="plus()">
+      </div>
+      <button class="add_to_cart"><div class="in_button"><img src="./images/icon-cart.svg">Add to cart</div></button>
+    </div>
+    </div>
+  </div>
+
+<div class="lightbox">
+
+<div class="container_strzalki">
+<img src="./images/icon-previous.svg" class="arrow" onclick="next()">
+<img src="./images/image-product-1.jpg" id="zdjecie1"> 
+<img src="./images/icon-next.svg" class="arrow">
+</div>
+</div>
+  
+
+</div>
+
+  <script src="js.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+    <input id="file" type="file">
+    <button id="btn" onclick="pokazZdj()">wczytaj zdjecie</button>
+   <div id="left"></div>
+   <input type="range" id="range" max="50" min="0" onchange="pasek()">
+    <input type="checkbox" id="checkbox" onclick="cos()">
+    <div class="container2">
+    <input type="button" value="filtr" placeholder="F1" id="filtr" onclick="f1()">
+    <input type="button" value="filtr" placeholder="F2"id="filtr" onclick="f2()">
+    <input type="button" value="filtr" placeholder="F3"id="filtr" onclick="f3()">
+    <input type="button" value="filtr" placeholder="F4"id="filtr" onclick="f4()">
+    <input type="button" value="filtr" placeholder="F5"id="filtr" onclick="f5()">
+    <input type="button" value="filtr" placeholder="F6"id="filtr" onclick="f6()">
+    <input type="button" value="filtr" placeholder="F7"id="filtr" onclick="f7()">
+    <input type="button" value="filtr" placeholder="F8"id="filtr" onclick="f8()">
+
+     <input type="button" value="wielkosc" placeholder="1/1"id="wielkosc" onclick="w1()">
+    <input type="button" value="wielkosc" placeholder="16/9"id="wielkosc" onclick="w2()">
+    <input type="button" value="wielkosc" placeholder="4/3"id="wielkosc" onclick="w3()">
+    <input type="button" value="wielkosc" placeholder="9/16"id="wielkosc" onclick="w4()">
+    </div>
+    </div>
+    <script src="js.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+.body,
+html {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.wszystko {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.przycisk {
+    height: 70px;
+    width: 200px;
+    background-color: blanchedalmond;
+    justify-content: center;
+    align-items: center;
+}
+
+#zrobione {
+    height: 350px;
+    width: 700px;
+    justify-content: center;
+    align-items: center;
+    background-color: blueviolet;
+    gap: 10px;
+}
+
+.container {
+    background-color: bisque;
+    height: 500px;
+    width: 700px;
+    position: relative;
+}
+
+#kolory {
+    width: 700px;
+    height: 200px;
+    display: flex;
+    margin-top: 10%;
+    
+}
+
+.kolo1 {
+    background-color: lightskyblue;
+    width: 140px;
+    height: 150px;
+}
+
+.kolo2 {
+    background-color: lightgreen;
+    width: 140px;
+    height: 150px;
+}
+
+.kolo3 {
+    background-color: rgb(255, 255, 113);
+    width: 140px;
+    height: 150px;
+}
+
+.kolo4 {
+    background-color: lightsalmon;
+    width: 140px;
+    height: 150px;
+}
+
+.kolo5 {
+    background-color: rgb(255, 112, 112);
+    width: 140px;
+    height: 150px;
+}
+
+#krecha {
+
+    position: absolute;
+    width: 30px;
+    height: 180px;
+    background-color: black;
+    
+}

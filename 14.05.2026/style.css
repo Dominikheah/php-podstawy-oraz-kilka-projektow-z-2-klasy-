@@ -1,0 +1,16 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+.prawo{
+    margin-left: 50px;
+}
+.prawo_scroll{
+overflow: scroll;
+ height: 150px;
+    width: 200px;
+     display: flex;
+    flex-direction: column;
+    gap: 20px;
+}

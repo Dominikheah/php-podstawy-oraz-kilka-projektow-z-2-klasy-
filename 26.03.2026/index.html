@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="inputy">
+            <input type="text" id="metry" placeholder="metry">
+            <input type="number" id="katy" placeholder="kąty">
+            <p>Kolor :</p>
+            <select name="Kolor" id="imageSelector" placeholder="Kolor">
+                <option value="czarne.jpg">Czarny</option>
+                <option value="zielone.jpg">zielony +100zł</option>
+                <option value="niebieskie.jpg">niebieski +10000000000zł</option>
+            </select>
+            <p>Podmorowka:</p>
+            <select name="podmorowka" id="podmur" placeholder="podmorowka">
+                <option value="tak1">Tak</option>
+                <option value="nie1">Nie</option>
+            </select>
+            <input type="number" id ="furtki" placeholder="ilosc furtek">
+            <p>Brama:</p>
+            <select name="brama" id="typBrama" placeholder="tak/nie">
+                <option value="choose">Tak</option>
+                <option value="choose">Nie</option>
+            </select>
+            <input type="number" placeholder="ilość bram">
+
+            <select name="rodzaj" id="rodzaj">
+                <option value="automatyczna brama.jpg">Automatyczna</option>
+                <option value="skrzydłowa.jpg">Skrzydłowa</option>
+            </select>
+
+            <p>rodzaj panelu:</p>
+            <select name="panel" id="panel" placeholder="rodzaj panelu">
+                <option value="panel">3mm</option>
+                <option value="panel">4mm</option>
+                <option value="panel">5mm</option>
+            </select>
+
+        </div>
+        <button id="buttonOblicz" onclick="Oblicz()">Oblicz Cene</button>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>brutto</th>
+                <th>netto</th>
+                <th>ilosc</th>
+                <th>nazwa</th>
+                <th>przedmiot</th>
+            </tr>
+        </thead>
+    </table>
+    <div class="barwa" id=barw><img id="activeImage" src="czarne.jpg" alt="Wybrane zdjęcie"
+            style="max-width: 300px; display: block; margin-top: 20px;"></div>
+
+    <div class="brama" id=bramaa><img id="active" src="./skrzydłowa.jpg"
+            style="max-width: 300px;  margin-top: 20px; margin-left: 100px;"></div>
+
+    <script src="js.js"></script>
+</body>
+
+</html>

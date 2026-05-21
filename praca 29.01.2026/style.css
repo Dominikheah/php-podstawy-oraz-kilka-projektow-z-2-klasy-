@@ -1,0 +1,28 @@
+body, html{
+    margin: 0;
+    padding: 0;
+}
+ul{
+    
+    margin: 40px;
+    gap: 50px;
+}
+li{
+    
+list-style-type: none;
+}
+button{
+    height: 70px;
+    width: 400px;
+    background-color: chocolate;
+}
+h1{
+    margin-left: 40%;
+    margin-top: -20%;
+}
+p{
+    margin-left: 40%;
+}
+img{
+    margin-left: 40%;
+}

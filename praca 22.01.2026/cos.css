@@ -1,0 +1,55 @@
+body, html{
+    margin: 0;
+    padding: 0;
+}
+.kwadrat{
+    border: 2px dashed black;
+    height: 850px;
+    width: 400px;
+    margin: 40px;
+    
+}
+.dodaj{
+    height: 50px;
+    width: 300px;
+    margin: 45px;
+ 
+   
+}
+ .kwadrat #dodaj{
+height: 30px;
+width: 90%;
+margin: 15px;
+
+}
+ .kwadrat #two{
+height: 250px;
+width: 90%;
+margin: 15px;
+}
+.kwadrat2{
+    border: 2px dashed black;
+    height: 850px;
+    width: 700px;
+    margin: 40px;
+   
+}
+.cosie{
+    display: flex;
+}
+.list{
+    list-style-type: none;
+    margin: 5px;
+}
+#dodaj2{
+     height: 50px;
+    width: 300px;
+    margin: 45px;
+ 
+}
+#kwadrat3{
+    border: 2px dashed black;
+       height: 850px;
+    width: 700px;
+    margin: 40px;
+}
